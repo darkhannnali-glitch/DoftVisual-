@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "doftvisual",
+  "version": "1.0.0",
+  "name": "DoftVisual",
+  "description": "DoftVisual Minecraft Visual Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.doftvisual.client.DoftVisual"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
