@@ -3,6 +3,7 @@ package me.doftvisual.client;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.text.Text;
+import net.minecraft.client.gui.Click;
 
 public class VisualScreen extends Screen {
 
@@ -19,36 +20,49 @@ public class VisualScreen extends Screen {
         int x = width / 2;
         int y = height / 2;
 
-        context.fill(x - 150, y - 110, x + 150, y + 110, 0xEE100A1C);
-
-        context.drawCenteredTextWithShadow(
-                textRenderer, Text.literal("DOFTVISUAL"),
-                x, y - 85, 0xFFB46AFF
+        context.fill(
+                x - 150, y - 110,
+                x + 150, y + 110,
+                0xEE100A1C
         );
 
         context.drawCenteredTextWithShadow(
-                textRenderer, Text.literal("NO FOG: " + (noFog ? "ON" : "OFF")),
-                x, y - 30, noFog ? 0xFF55FF99 : 0xFFFF7777
+                textRenderer,
+                Text.literal("DOFTVISUAL"),
+                x, y - 85,
+                0xFFB46AFF
         );
 
         context.drawCenteredTextWithShadow(
-                textRenderer, Text.literal("Click to toggle"),
-                x, y + 10, 0xFFFFFFFF
+                textRenderer,
+                Text.literal("NO FOG: " + (noFog ? "ON" : "OFF")),
+                x, y - 30,
+                noFog ? 0xFF55FF99 : 0xFFFF7777
+        );
+
+        context.drawCenteredTextWithShadow(
+                textRenderer,
+                Text.literal("Click to toggle"),
+                x, y + 10,
+                0xFFFFFFFF
         );
     }
 
     @Override
-    public boolean mouseClicked(double mouseX, double mouseY, int button) {
+    public boolean mouseClicked(Click click, boolean doubled) {
+        double mouseX = click.x();
+        double mouseY = click.y();
+
         int x = width / 2;
         int y = height / 2;
 
-        if (button == 0 &&
-                mouseX >= x - 110 && mouseX <= x + 110 &&
-                mouseY >= y - 45 && mouseY <= y + 25) {
+        if (mouseX >= x - 110 && mouseX <= x + 110
+                && mouseY >= y - 45 && mouseY <= y + 25) {
+
             noFog = !noFog;
             return true;
         }
 
-        return super.mouseClicked(mouseX, mouseY, button);
+        return super.mouseClicked(click, doubled);
     }
 }
