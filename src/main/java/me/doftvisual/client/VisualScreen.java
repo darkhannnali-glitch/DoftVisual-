@@ -59,7 +59,7 @@ public class VisualScreen extends Screen {
         if (mouseX >= x - 110 && mouseX <= x + 110
                 && mouseY >= y - 45 && mouseY <= y + 25) {
 
-            noFog = !noFog;
+            DoftVisual.noFogEnabled = !DoftVisual.noFogEnabled;
             return true;
         }
 
