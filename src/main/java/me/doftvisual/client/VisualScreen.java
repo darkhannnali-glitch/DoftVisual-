@@ -35,7 +35,7 @@ public class VisualScreen extends Screen {
 
         context.drawCenteredTextWithShadow(
                 textRenderer,
-                Text.literal("NO FOG: " + (noFog ? "ON" : "OFF")),
+                Text.literal("NO FOG: " + (DoftVisual.noFogEnabled ? "ON" : "OFF")),
                 x, y - 30,
                 DoftVisual.noFogEnabled ? 0xFF55FF99 : 0xFFFF7777
         );
