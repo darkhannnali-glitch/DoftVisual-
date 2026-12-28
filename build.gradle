@@ -6,7 +6,7 @@ version = '1.0.0'
 group = 'me.doftvisual'
 
 base {
-    archivesName = 'DoftVisual'
+    archivesBaseName = 'By-Alarijus'
 }
 
 repositories {
