@@ -1,9 +1,10 @@
+
 {
   "schemaVersion": 1,
-  "id": "doftvisual",
+  "id": "byalarijus",
   "version": "1.0.0",
-  "name": "DoftVisual",
-  "description": "DoftVisual Minecraft Visual Client",
+  "name": "By Alarijus",
+  "description": "By Alarijus Minecraft Visual Mod",
   "environment": "client",
   "entrypoints": {
     "client": [
