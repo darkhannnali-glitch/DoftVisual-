@@ -2,12 +2,10 @@ package me.doftvisual.client;
 
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
-import net.minecraft.text.Text;
 import net.minecraft.client.gui.Click;
+import net.minecraft.text.Text;
 
 public class VisualScreen extends Screen {
-
-    
 
     public VisualScreen() {
         super(Text.literal("DoftVisual"));
@@ -56,8 +54,8 @@ public class VisualScreen extends Screen {
         int x = width / 2;
         int y = height / 2;
 
-        if (mouseX >= x - 110 && mouseX <= x + 110
-                && mouseY >= y - 45 && mouseY <= y + 25) {
+        if (mouseX >= x - 150 && mouseX <= x + 150
+                && mouseY >= y - 110 && mouseY <= y + 110) {
 
             DoftVisual.noFogEnabled = !DoftVisual.noFogEnabled;
             return true;
