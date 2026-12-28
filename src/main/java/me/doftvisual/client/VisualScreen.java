@@ -7,7 +7,7 @@ import net.minecraft.client.gui.Click;
 
 public class VisualScreen extends Screen {
 
-    private boolean noFog = false;
+    
 
     public VisualScreen() {
         super(Text.literal("DoftVisual"));
@@ -37,7 +37,7 @@ public class VisualScreen extends Screen {
                 textRenderer,
                 Text.literal("NO FOG: " + (noFog ? "ON" : "OFF")),
                 x, y - 30,
-                noFog ? 0xFF55FF99 : 0xFFFF7777
+                DoftVisual.noFogEnabled ? 0xFF55FF99 : 0xFFFF7777
         );
 
         context.drawCenteredTextWithShadow(
