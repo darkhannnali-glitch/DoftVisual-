@@ -12,6 +12,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class DoftVisual implements ClientModInitializer {
+    public static boolean noFogEnabled = false;
 
     public static final Logger LOGGER =
             LoggerFactory.getLogger("DoftVisual");
